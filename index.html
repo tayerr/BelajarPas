@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kenali kecenderungan cara belajarmu melalui 8 pertanyaan singkat. Dapatkan gambaran gaya belajar dan rekomendasi strategi belajar dari BelajarPas.">
+  <meta name="keywords" content="tes gaya belajar, gaya belajar visual, auditori, kinestetik, tips belajar, BelajarPas">
+  <meta name="author" content="BelajarPas">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BelajarPas — Temukan Cara Belajar yang Paling Pas">
+  <meta property="og:description" content="Jawab 8 pertanyaan singkat dan dapatkan gambaran kecenderungan gaya belajar beserta rekomendasi belajar.">
+  <title>BelajarPas — Temukan Cara Belajar yang Paling Pas</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { 50:'#eff6ff', 100:'#dbeafe', 500:'#3b82f6', 600:'#2563eb', 700:'#1d4ed8', 900:'#1e3a8a' },
+            violet: { 50:'#f5f3ff', 100:'#ede9fe', 500:'#8b5cf6', 600:'#7c3aed' }
+          },
+          fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "BelajarPas",
+    "description": "Kuis reflektif untuk mengenali kecenderungan gaya belajar dan mendapatkan rekomendasi strategi belajar.",
+    "inLanguage": "id"
+  }
+  </script>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header" id="top">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Navigasi utama">
+      <a href="#top" class="brand-lockup" aria-label="BelajarPas, ke beranda">
+        <span class="brand-mark"><i data-lucide="brain-circuit" aria-hidden="true"></i></span>
+        <span class="brand-name">Belajar<span>Pas</span></span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle md:hidden" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+      <div class="hidden items-center gap-8 md:flex">
+        <a class="nav-link" href="#masalah">Tantangan</a>
+        <a class="nav-link" href="#manfaat">Manfaat</a>
+        <a class="nav-link" href="#cara-kerja">Cara Kerja</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="button button-small" href="./quiz/">Mulai Tes <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu hidden md:hidden">
+      <a href="#masalah">Tantangan</a>
+      <a href="#manfaat">Manfaat</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#faq">FAQ</a>
+      <a href="./quiz/" class="mobile-cta">Mulai Tes Sekarang</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero-section">
+      <div class="hero-orb orb-one" aria-hidden="true"></div>
+      <div class="hero-orb orb-two" aria-hidden="true"></div>
+      <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:py-24 lg:px-8 lg:py-28">
+        <div class="reveal">
+          <div class="eyebrow-pill"><span class="live-dot"></span> Untuk siswa SMA dan mahasiswa</div>
+          <h1 class="hero-title">Belajar lebih nyaman saat kamu tahu <span class="gradient-text">cara yang cocok untukmu.</span></h1>
+          <p class="hero-copy">Kenali kecenderungan cara kamu menerima informasi lewat 8 pertanyaan singkat. Temukan ide strategi belajar yang bisa kamu coba mulai hari ini.</p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a class="button button-primary" href="./quiz/">Mulai Tes Sekarang <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            <a class="button button-ghost" href="#cara-kerja">Lihat cara kerja <i data-lucide="chevron-down" aria-hidden="true"></i></a>
+          </div>
+          <div class="hero-trust-row">
+            <span><i data-lucide="clock-3" aria-hidden="true"></i> ± 3–5 menit</span>
+            <span><i data-lucide="list-checks" aria-hidden="true"></i> 8 pertanyaan</span>
+            <span><i data-lucide="shield-check" aria-hidden="true"></i> Tanpa login</span>
+          </div>
+        </div>
+
+        <div class="hero-art-wrap reveal reveal-delay" aria-label="Ilustrasi pelajar yang sedang belajar dengan beberapa media">
+          <div class="hero-art-card">
+            <div class="art-topline"><span class="art-chip">BELAJARPAS INSIGHT</span><i data-lucide="sparkles" aria-hidden="true"></i></div>
+            <div class="art-headline">Satu tujuan,<br><span>beragam cara belajar.</span></div>
+            <div class="art-illustration">
+              <div class="art-sun"></div>
+              <div class="art-book book-left"><span></span><span></span><span></span></div>
+              <div class="art-person">
+                <div class="person-hair"></div><div class="person-face"></div>
+                <div class="person-body"></div><div class="person-arm"></div>
+              </div>
+              <div class="art-note note-one"><i data-lucide="lightbulb" aria-hidden="true"></i></div>
+              <div class="art-note note-two"><i data-lucide="headphones" aria-hidden="true"></i></div>
+              <div class="art-book book-right"><span></span><span></span></div>
+              <div class="art-doodle doodle-one"></div><div class="art-doodle doodle-two"></div>
+            </div>
+            <div class="art-legend">
+              <span><i class="legend-dot visual"></i> Visual</span>
+              <span><i class="legend-dot audio"></i> Auditori</span>
+              <span><i class="legend-dot move"></i> Kinestetik</span>
+            </div>
+          </div>
+          <div class="floating-card floating-card-top"><span class="float-icon purple"><i data-lucide="sparkles" aria-hidden="true"></i></span><span><strong>Kenali dirimu</strong><small>Mulai dari kebiasaan</small></span></div>
+          <div class="floating-card floating-card-bottom"><span class="float-icon blue"><i data-lucide="check-check" aria-hidden="true"></i></span><span><strong>Hasil langsung</strong><small>Tips yang bisa dicoba</small></span></div>
+        </div>
+      </div>
+      <div class="hero-bottom-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section id="masalah" class="section-pad">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="section-heading reveal">
+          <p class="section-kicker">PERNAH MERASAKAN INI?</p>
+          <h2 class="section-title">Sudah belajar lama, tapi materi masih terasa sulit menempel?</h2>
+          <p class="section-description">Bisa jadi kamu perlu mengevaluasi strategi belajar yang digunakan. Setiap materi dan situasi bisa membutuhkan pendekatan yang berbeda.</p>
+        </div>
+        <div class="problem-grid mt-12">
+          <article class="problem-card reveal"><span class="problem-icon pink"><i data-lucide="book-x" aria-hidden="true"></i></span><h3>Membaca berulang kali</h3><p>Sudah membaca halaman yang sama berkali-kali, tetapi masih kesulitan menjelaskan kembali isinya.</p></article>
+          <article class="problem-card reveal reveal-delay-1"><span class="problem-icon blue"><i data-lucide="clock-4" aria-hidden="true"></i></span><h3>Belajar terasa melelahkan</h3><p>Waktu belajar panjang, tetapi kamu belum menemukan aktivitas yang membuatmu tetap fokus.</p></article>
+          <article class="problem-card reveal reveal-delay-2"><span class="problem-icon purple"><i data-lucide="circle-help" aria-hidden="true"></i></span><h3>Bingung memilih metode</h3><p>Catatan, video, diskusi, atau latihan soal—mana yang sebaiknya dicoba untuk materi tertentu?</p></article>
+        </div>
+        <p class="soft-note reveal"><i data-lucide="info" aria-hidden="true"></i> Kesulitan belajar tidak selalu disebabkan oleh gaya belajar. Faktor seperti kualitas tidur, lingkungan, motivasi, dan tingkat kesulitan materi juga berpengaruh.</p>
+      </div>
+    </section>
+
+    <!-- SOLUTION -->
+    <section id="solusi" class="solution-section section-pad">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:px-8">
+        <div class="solution-visual reveal">
+          <div class="solution-window">
+            <div class="window-bar"><span></span><span></span><span></span><b>BelajarPas · Ringkasan</b></div>
+            <div class="window-content">
+              <p class="mini-label">GAMBARAN KECENDERUNGAN</p>
+              <h3>Temukan pendekatan yang ingin kamu coba.</h3>
+              <div class="mini-result"><div class="mini-circle"><i data-lucide="eye" aria-hidden="true"></i></div><div><strong>Visual</strong><small>Contoh hasil kuis</small></div><span class="mini-tag">Ilustrasi</span></div>
+              <div class="mini-bars"><span style="width:78%"></span><span style="width:54%"></span><span style="width:38%"></span></div>
+              <div class="mini-tip"><i data-lucide="lightbulb" aria-hidden="true"></i><span><b>Ide strategi:</b> coba peta konsep, diagram, dan rangkuman visual.</span></div>
+            </div>
+          </div>
+          <div class="solution-sparkle sparkle-a">✦</div><div class="solution-sparkle sparkle-b">✧</div>
+        </div>
+        <div class="reveal">
+          <p class="section-kicker">KENALAN DENGAN BELAJARPAS</p>
+          <h2 class="section-title">Mulai dari mengenali kebiasaan, lalu coba strategi yang lebih beragam.</h2>
+          <p class="section-description">BelajarPas adalah kuis reflektif sederhana yang membantu kamu melihat kecenderungan saat menerima dan mengolah informasi. Setelah menjawab 8 pertanyaan, kamu akan mendapat gambaran hasil dan rekomendasi cara belajar.</p>
+          <div class="solution-points">
+            <div><span><i data-lucide="check" aria-hidden="true"></i></span><p><b>Singkat dan mudah diikuti</b><small>Jawab pertanyaan berdasarkan kebiasaanmu sehari-hari.</small></p></div>
+            <div><span><i data-lucide="check" aria-hidden="true"></i></span><p><b>Hasil yang mudah dipahami</b><small>Lihat ringkasan kecenderungan dan penjelasan singkat.</small></p></div>
+            <div><span><i data-lucide="check" aria-hidden="true"></i></span><p><b>Ada ide untuk dicoba</b><small>Gunakan tips sebagai inspirasi, bukan aturan yang membatasi.</small></p></div>
+          </div>
+          <a class="text-link" href="./quiz/">Coba kuis BelajarPas <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section id="manfaat" class="section-pad">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="section-heading reveal"><p class="section-kicker">APA YANG KAMU DAPATKAN?</p><h2 class="section-title">Bukan label, melainkan titik awal untuk belajar lebih sadar.</h2><p class="section-description">Gunakan hasil kuis untuk mengevaluasi kebiasaan dan bereksperimen dengan cara belajar yang sesuai kebutuhan.</p></div>
+        <div class="benefit-grid mt-12">
+          <article class="benefit-card reveal"><span class="benefit-icon blue"><i data-lucide="compass" aria-hidden="true"></i></span><h3>Lebih mengenal kebiasaan</h3><p>Sadari pendekatan yang selama ini terasa nyaman ketika mempelajari hal baru.</p></article>
+          <article class="benefit-card reveal reveal-delay-1"><span class="benefit-icon purple"><i data-lucide="lightbulb" aria-hidden="true"></i></span><h3>Menemukan ide strategi</h3><p>Dapatkan inspirasi seperti mind map, diskusi, latihan praktik, dan metode lainnya.</p></article>
+          <article class="benefit-card reveal reveal-delay-2"><span class="benefit-icon cyan"><i data-lucide="layers-3" aria-hidden="true"></i></span><h3>Belajar lebih variatif</h3><p>Eksplorasi kombinasi membaca, melihat, mendengar, berdiskusi, dan mencoba.</p></article>
+          <article class="benefit-card reveal"><span class="benefit-icon green"><i data-lucide="target" aria-hidden="true"></i></span><h3>Membuat rencana belajar</h3><p>Pilih satu atau dua tips yang realistis untuk diterapkan pada materi berikutnya.</p></article>
+          <article class="benefit-card reveal reveal-delay-1"><span class="benefit-icon orange"><i data-lucide="refresh-cw" aria-hidden="true"></i></span><h3>Mengevaluasi cara belajar</h3><p>Amati strategi mana yang membantu pemahamanmu dan sesuaikan bila diperlukan.</p></article>
+          <article class="benefit-card reveal reveal-delay-2"><span class="benefit-icon pink"><i data-lucide="smile" aria-hidden="true"></i></span><h3>Mulai tanpa tekanan</h3><p>Ikuti kuis singkat dengan bahasa sederhana dan tanpa proses registrasi akun.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="cara-kerja" class="how-section section-pad">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="section-heading reveal"><p class="section-kicker">MUDAH DIMULAI</p><h2 class="section-title">Empat langkah menuju insight belajar.</h2><p class="section-description">Tidak perlu persiapan khusus. Cukup jawab sesuai kebiasaanmu.</p></div>
+        <div class="steps-grid mt-14">
+          <article class="step-item reveal"><div class="step-number">01</div><span class="step-icon"><i data-lucide="mouse-pointer-click" aria-hidden="true"></i></span><h3>Mulai tes</h3><p>Tekan tombol Mulai Tes untuk membuka kuis BelajarPas.</p></article>
+          <article class="step-item reveal reveal-delay-1"><div class="step-number">02</div><span class="step-icon"><i data-lucide="list-checks" aria-hidden="true"></i></span><h3>Jawab 8 pertanyaan</h3><p>Pilih jawaban yang paling menggambarkan kebiasaan belajarmu.</p></article>
+          <article class="step-item reveal reveal-delay-2"><div class="step-number">03</div><span class="step-icon"><i data-lucide="user-round" aria-hidden="true"></i></span><h3>Isi identitas</h3><p>Masukkan nama dan email sebelum melihat ringkasan hasil.</p></article>
+          <article class="step-item reveal reveal-delay-3"><div class="step-number">04</div><span class="step-icon"><i data-lucide="chart-no-axes-combined" aria-hidden="true"></i></span><h3>Lihat hasil</h3><p>Dapatkan gambaran kecenderungan dan rekomendasi belajar.</p></article>
+        </div>
+        <div class="text-center mt-12"><a class="button button-primary" href="./quiz/">Mulai Tes Sekarang <i data-lucide="arrow-right" aria-hidden="true"></i></a></div>
+      </div>
+    </section>
+
+    <!-- ADVANTAGES -->
+    <section id="keunggulan" class="section-pad">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="section-heading reveal"><p class="section-kicker">DIBUAT AGAR PRAKTIS</p><h2 class="section-title">Pengalaman sederhana, dari awal sampai hasil.</h2></div>
+        <div class="advantage-grid mt-10">
+          <div class="advantage"><i data-lucide="gift" aria-hidden="true"></i><div><h3>Gratis digunakan</h3><p>Mulai kuis tanpa biaya.</p></div></div>
+          <div class="advantage"><i data-lucide="timer" aria-hidden="true"></i><div><h3>Proses singkat</h3><p>Hanya 8 pertanyaan.</p></div></div>
+          <div class="advantage"><i data-lucide="mouse-pointer-2" aria-hidden="true"></i><div><h3>Mudah digunakan</h3><p>Alur sederhana dan jelas.</p></div></div>
+          <div class="advantage"><i data-lucide="smartphone" aria-hidden="true"></i><div><h3>Mobile friendly</h3><p>Nyaman dibuka di ponsel.</p></div></div>
+          <div class="advantage"><i data-lucide="zap" aria-hidden="true"></i><div><h3>Hasil langsung</h3><p>Ringkasan muncul setelah kuis.</p></div></div>
+          <div class="advantage"><i data-lucide="user-round-check" aria-hidden="true"></i><div><h3>Tanpa akun</h3><p>Tidak perlu membuat password.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq-section section-pad">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[.8fr_1.2fr] lg:px-8">
+        <div class="reveal"><p class="section-kicker">FAQ</p><h2 class="section-title">Masih ada yang ingin kamu tanyakan?</h2><p class="section-description">Berikut beberapa hal yang sering ditanyakan sebelum mencoba BelajarPas.</p><div class="faq-help"><i data-lucide="message-circle-question" aria-hidden="true"></i><p><b>Belum menemukan jawaban?</b><small>Mulai kuis dan kenali alurnya secara langsung.</small></p></div></div>
+        <div class="faq-list reveal">
+          <details class="faq-item" open><summary>Apakah BelajarPas gratis?</summary><p>Ya. Kuis BelajarPas pada versi ini dapat dicoba secara gratis dan tidak memerlukan pembuatan akun.</p></details>
+          <details class="faq-item"><summary>Berapa lama waktu yang dibutuhkan?</summary><p>Kuis terdiri dari 8 pertanyaan. Waktu pengerjaan bergantung pada kecepatan membaca dan memilih jawaban; perkiraannya sekitar 3–5 menit.</p></details>
+          <details class="faq-item"><summary>Siapa yang bisa menggunakan BelajarPas?</summary><p>BelajarPas ditujukan terutama untuk siswa SMA dan mahasiswa yang ingin merefleksikan kebiasaan belajarnya.</p></details>
+          <details class="faq-item"><summary>Apakah hasilnya menentukan kemampuan atau kecerdasan saya?</summary><p>Tidak. Hasil hanya menggambarkan kecenderungan berdasarkan pilihan jawaban dalam kuis sederhana. Hasil ini bukan diagnosis, tes kecerdasan, atau instrumen psikometri yang tervalidasi.</p></details>
+          <details class="faq-item"><summary>Apakah saya hanya boleh belajar dengan satu gaya?</summary><p>Tidak. Kamu dapat menggunakan berbagai cara belajar. Kebutuhan bisa berubah sesuai materi, tujuan, lingkungan, dan situasi belajar.</p></details>
+          <details class="faq-item"><summary>Apakah nama dan email saya disimpan?</summary><p>Pada versi simulasi frontend ini, nama dan email diproses sementara di browser untuk menampilkan hasil. Data tidak dikirim ke server dan tidak disimpan ke database.</p></details>
+          <details class="faq-item"><summary>Bagaimana jika hasil beberapa kategori sama?</summary><p>Jika ada skor tertinggi yang sama, halaman hasil dapat menampilkan kombinasi kecenderungan. Kamu bisa mencoba rekomendasi dari masing-masing kategori.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta-section">
+      <div class="cta-decoration cta-decoration-one" aria-hidden="true"></div><div class="cta-decoration cta-decoration-two" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-4xl px-5 py-20 text-center md:py-24">
+        <span class="cta-kicker"><i data-lucide="sparkles" aria-hidden="true"></i> LANGKAH KECIL, INSIGHT BARU</span>
+        <h2 class="mt-5 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">Siap menemukan cara belajar yang lebih pas?</h2>
+        <p class="mx-auto mt-5 max-w-2xl text-base leading-7 text-blue-100 sm:text-lg">Luangkan beberapa menit untuk mengenali kebiasaanmu. Mulai kuis BelajarPas dan temukan strategi yang ingin kamu coba.</p>
+        <a class="button button-white mt-9" href="./quiz/">Mulai Tes Sekarang <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+        <p class="mt-5 text-xs text-blue-200">Gratis · 8 pertanyaan · Tanpa login</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="mx-auto flex max-w-7xl flex-col gap-8 px-5 py-10 md:flex-row md:items-center md:justify-between lg:px-8">
+      <div class="max-w-md">
+        <a href="#top" class="brand-lockup"><span class="brand-mark"><i data-lucide="brain-circuit" aria-hidden="true"></i></span><span class="brand-name">Belajar<span>Pas</span></span></a>
+        <p class="mt-4 text-sm leading-6 text-slate-500">Teman refleksi untuk mengenali kebiasaan belajar dan mengeksplorasi strategi yang bisa kamu coba.</p>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-slate-500">
+        <a href="#solusi">Tentang</a><a href="#manfaat">Manfaat</a><a href="#cara-kerja">Cara Kerja</a><a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="border-t border-slate-200"><div class="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between lg:px-8"><p>© <span id="year"></span> BelajarPas. Hak cipta dilindungi.</p><p>Dibuat untuk mendukung eksplorasi cara belajar.</p></div></div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Kembali ke atas"><i data-lucide="arrow-up" aria-hidden="true"></i></button>
+  <script src="js/main.js"></script>
+</body>
+</html>
